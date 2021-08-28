@@ -1,6 +1,6 @@
 # How to flash opendps from scratch
 
-#### This guide is a walk-through on how to how to flash opendps from scratch on Fedora 34. It should be very similar on most other Linux distro's, but no guarantees.
+**This guide is a walk-through on how to how to flash opendps from scratch on Fedora 34. It should be very similar on most other Linux distro's, but no guarantees.**
 
 *Disclaimer: before you flash, decide if you have the equipment, technical knowledge and patience to do so. While opendps is a fantastic software, it is not without its bugs and issues. If you end up with a bricked device, there is no guarantee you will be able to recover it.*
 
